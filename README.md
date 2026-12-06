@@ -10,7 +10,9 @@ Haz clic en el botón **Open in Colab** correspondiente a cada tarea para visual
 
 | Tarea | Descripción del Proyecto | Enlace Directo (Modo Lector) | Estado |
 | :--- | :--- | :---: | :---: |
-| **Tarea 01** | **Homografía 2D y Proyección Perspectiva 3D → 2D**<br>• Corrección de perspectiva de un reloj mediante matriz de homografía $H$ ($3\times3$) y mapeo inverso.<br>• Transformación euclidiana 3D ($\mathbf{T}$), proyección perspectiva ($\mathbf{P}$), matriz intrínseca ($\mathbf{K}$) y matriz de cámara completa ($\mathbf{A}$) de una pirámide. | [![Open In Colab](https://google.com)](https://colab.research.google.com/drive/15q89bXmsbLUF9z_SU-2IKXidR_cv_zcc?usp=sharing) | ✅ Completado |
+
+| **Tarea 01** | **Homografía 2D y Proyección Perspectiva 3D → 2D**<br>• Corrección de perspectiva de un reloj mediante matriz de homografía $H$ ($3\times3$) y mapeo inverso.<br>• Transformación euclidiana 3D ($\mathbf{T}$), proyección perspectiva ($\mathbf{P}$), matriz intrínseca ($\mathbf{K}$) y matriz de cámara completa ($\mathbf{A}$) de una pirámide. | [![Open In Colab](https://google.com)](https://google.com) | ✅ Completado |
+
 | **Tarea 02** | *Próximamente...* | *Pendiente* | ⏳ En espera |
 
 ---
