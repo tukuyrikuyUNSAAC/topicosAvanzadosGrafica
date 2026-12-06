@@ -11,7 +11,7 @@ Haz clic en el botón **Abrir en Colab** correspondiente a cada tarea para visua
 | Tarea | Descripción del Proyecto | Enlace Directo (Modo Lector) | Estado |
 | :--- | :--- | :---: | :---: |
 | **Tarea 01** | **Homografía 2D y Proyección Perspectiva 3D → 2D**<br>• Corrección de perspectiva de un reloj mediante matriz de homografía $H$ ($3\times3$) y mapeo inverso.<br>• Transformación euclidiana 3D ($\mathbf{T}$), proyección perspectiva ($\mathbf{P}$), matriz intrínseca ($\mathbf{K}$) y matriz de cámara completa ($\mathbf{A}$) de una pirámide. | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://google.com) | ✅ Completado |
-| **Tarea 02** | *Próximamente...* | *Pendiente* | ⏳ En espera |
+| **Tarea 02** | **[Título de la Tarea 02]**<br>• *[Traslacion, rotacion, escala].*<br>• *[Textura y Tablero de Ajedrez].* | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1-BDu230aeatjy8w1Dt9wrtSRc1Ed8yQK) | ✅ Completado |
 
 ---
 
@@ -32,6 +32,21 @@ El cuaderno de Google Colab de la **Tarea 01** está estructurado en dos bloques
    * **3.4:** Transformación afín a coordenadas de píxeles mediante matriz intrínseca ($\mathbf{w} = \mathbf{K}\mathbf{m}$).
    * **3.5:** Unificación en matriz completa de proyección ($\mathbf{A} = \mathbf{K}\mathbf{P}\mathbf{T}$).
    * **3.6:** Renderizado 2D de aristas y vértices etiquetados ($p_1$ a $p_5$).
+
+---
+
+## 🧠 Detalle de la Tarea 02
+
+El cuaderno de Google Colab de la **Tarea 02** está estructurado en los siguientes bloques desarrollados paso a paso:
+
+1. **Parte 1: [Nombre del Bloque 1]**
+   * *[Paso o algoritmo implementado 1].*
+   * *[Paso o algoritmo implementado 2].*
+   * *[Resultados o verificación visual].*
+
+2. **Parte 2: [Nombre del Bloque 2]**
+   * *[Paso o algoritmo implementado 1].*
+   * *[Paso o algoritmo implementado 2].*
 
 ---
 
