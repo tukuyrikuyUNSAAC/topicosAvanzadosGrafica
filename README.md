@@ -11,7 +11,7 @@ Haz clic en el botón **Abrir en Colab** correspondiente a cada tarea para visua
 | Tarea | Descripción del Proyecto | Enlace Directo (Modo Lector) | Estado |
 | :--- | :--- | :---: | :---: |
 | **Tarea 01** | **Homografía 2D y Proyección Perspectiva 3D → 2D**<br>• Corrección de perspectiva de un reloj mediante matriz de homografía $H$ ($3\times3$) y mapeo inverso.<br>• Transformación euclidiana 3D ($\mathbf{T}$), proyección perspectiva ($\mathbf{P}$), matriz intrínseca ($\mathbf{K}$) y matriz de cámara completa ($\mathbf{A}$) de una pirámide. | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://google.com) | ✅ Completado |
-| **Tarea 02** | **[Título de la Tarea 02]**<br>• *[Traslacion, rotacion, escala].*<br>• *[Textura y Tablero de Ajedrez].* | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1-BDu230aeatjy8w1Dt9wrtSRc1Ed8yQK) | ✅ Completado |
+| **Tarea 02** | **Transformaciones Gométricas**<br>• *[Traslacion, rotacion, escala].*<br>• *[Textura y Tablero de Ajedrez].* | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1-BDu230aeatjy8w1Dt9wrtSRc1Ed8yQK) | ✅ Completado |
 | **Tarea 03** | **Curvas y Superficies 3D (Revolución y Bézier Bicúbica)**<br>• Generación de mallas 3D por revolución a partir de perfiles vectoriales 2D (SVG).<br>• Modelado interactivo de superficies de Bézier bicúbicas de 16 puntos de control (Cúpula y Silla de Montar) mediante el algoritmo de De Casteljau. | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1OLy6_mJfgdnipHbbrmF0dLNhMQRl9VEC?usp=sharing) | ✅ Completado |
 
 ---
@@ -40,12 +40,12 @@ El cuaderno de Google Colab de la **Tarea 01** está estructurado en dos bloques
 
 El cuaderno de Google Colab de la **Tarea 02** está estructurado en los siguientes bloques desarrollados paso a paso:
 
-1. **Parte 1: [Nombre del Bloque 1]**
+1. **Parte 1: Trandormaciones Geometricas**
    * *[Paso o algoritmo implementado 1].*
    * *[Paso o algoritmo implementado 2].*
    * *[Resultados o verificación visual].*
 
-2. **Parte 2: [Nombre del Bloque 2]**
+2. **Parte 2: Estiramiento cambio de color tablero**
    * *[Paso o algoritmo implementado 1].*
    * *[Paso o algoritmo implementado 2].*
 
